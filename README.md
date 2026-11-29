@@ -2,8 +2,8 @@
 
 > 关键词: `warp masque` / `zerotrust masque` / `usque` / `aether masque` / `WarpScout`  
 > 排序: 按项目创建时间（从早到晚）  
-> 最后更新: 2026-11-28 05:30:17 UTC  
-> 共 180 个项目
+> 最后更新: 2026-11-29 04:37:10 UTC  
+> 共 182 个项目
 
 | # | 创建时间 | 项目名 | Star | 项目介绍 | 链接 |
 | ---: | --- | --- | ---: | --- | --- |
@@ -187,3 +187,5 @@
 | 178 | 2026-11-26 | HattabbI4/warpscout-gui-macos | 0 | Нативный клиент для сканера warpscout на macOS. | [点击查看](https://github.com/HattabbI4/warpscout-gui-macos) |
 | 179 | 2026-11-27 | h2yq2a2g/v6mux | 0 | Per-account Cloudflare WARP IPv6 MASQUE multiplexer for CLIProxyAPI | [点击查看](https://github.com/h2yq2a2g/v6mux) |
 | 180 | 2026-11-27 | drno88/warpscout-fork-gui | 0 | (无描述) | [点击查看](https://github.com/drno88/warpscout-fork-gui) |
+| 181 | 2026-11-28 | Mehi-s/BPB-VPN | 0 | An open-source VPN client for bypassing censorship, with self-deployed Cloudflare Workers, WARP, MASQUE, Psiphon, Tor, DNS mode and Chain proxies. | [点击查看](https://github.com/Mehi-s/BPB-VPN) |
+| 182 | 2026-11-28 | faripoorasl/BPB-VPN-Windows | 0 | BPB VPN for Windows — the Windows-desktop port of the BPB-VPN Android app. VLESS/WARP/MASQUE over Cloudflare, Psiphon, Tor, SSH — Xray-core + Wintun, Flutter UI. GPL-3.0 | [点击查看](https://github.com/faripoorasl/BPB-VPN-Windows) |
