@@ -2,8 +2,8 @@
 
 > 关键词: `warp masque` / `zerotrust masque` / `usque` / `aether masque` / `WarpScout`  
 > 排序: 按项目创建时间（从早到晚）  
-> 最后更新: 2026-11-29 04:37:10 UTC  
-> 共 182 个项目
+> 最后更新: 2026-11-30 05:07:12 UTC  
+> 共 185 个项目
 
 | # | 创建时间 | 项目名 | Star | 项目介绍 | 链接 |
 | ---: | --- | --- | ---: | --- | --- |
@@ -185,7 +185,10 @@
 | 176 | 2026-11-24 | mengxianbo/WARP-MASQUE-Android | 0 | Cloudflare WARP-MASQUE-Android | [点击查看](https://github.com/mengxianbo/WARP-MASQUE-Android) |
 | 177 | 2026-11-24 | cartchai/sing-box-lx | 0 | Mirror of Leadaxe/sing-box-lx v1.14.4-lx.36 (sing-box with a WARP MASQUE outbound) — dependency mirror for PlenTV, so the in-app VPN build does not hinge on one upstream repo staying up. | [点击查看](https://github.com/cartchai/sing-box-lx) |
 | 178 | 2026-11-26 | HattabbI4/warpscout-gui-macos | 0 | Нативный клиент для сканера warpscout на macOS. | [点击查看](https://github.com/HattabbI4/warpscout-gui-macos) |
-| 179 | 2026-11-27 | h2yq2a2g/v6mux | 0 | Per-account Cloudflare WARP IPv6 MASQUE multiplexer for CLIProxyAPI | [点击查看](https://github.com/h2yq2a2g/v6mux) |
-| 180 | 2026-11-27 | drno88/warpscout-fork-gui | 0 | (无描述) | [点击查看](https://github.com/drno88/warpscout-fork-gui) |
-| 181 | 2026-11-28 | Mehi-s/BPB-VPN | 0 | An open-source VPN client for bypassing censorship, with self-deployed Cloudflare Workers, WARP, MASQUE, Psiphon, Tor, DNS mode and Chain proxies. | [点击查看](https://github.com/Mehi-s/BPB-VPN) |
-| 182 | 2026-11-28 | faripoorasl/BPB-VPN-Windows | 0 | BPB VPN for Windows — the Windows-desktop port of the BPB-VPN Android app. VLESS/WARP/MASQUE over Cloudflare, Psiphon, Tor, SSH — Xray-core + Wintun, Flutter UI. GPL-3.0 | [点击查看](https://github.com/faripoorasl/BPB-VPN-Windows) |
+| 179 | 2026-11-26 | surena-prog/arena-vpn2 | 0 | Open-source Android VPN for censorship resistance — Aether, Shroudly, Geph5 & VLESS. | [点击查看](https://github.com/surena-prog/arena-vpn2) |
+| 180 | 2026-11-27 | h2yq2a2g/v6mux | 0 | Per-account Cloudflare WARP IPv6 MASQUE multiplexer for CLIProxyAPI | [点击查看](https://github.com/h2yq2a2g/v6mux) |
+| 181 | 2026-11-27 | drno88/warpscout-fork-gui | 0 | (无描述) | [点击查看](https://github.com/drno88/warpscout-fork-gui) |
+| 182 | 2026-11-28 | Mehi-s/BPB-VPN | 0 | An open-source VPN client for bypassing censorship, with self-deployed Cloudflare Workers, WARP, MASQUE, Psiphon, Tor, DNS mode and Chain proxies. | [点击查看](https://github.com/Mehi-s/BPB-VPN) |
+| 183 | 2026-11-28 | faripoorasl/BPB-VPN-Windows | 0 | BPB VPN for Windows — the Windows-desktop port of the BPB-VPN Android app. VLESS/WARP/MASQUE over Cloudflare, Psiphon, Tor, SSH — Xray-core + Wintun, Flutter UI. GPL-3.0 | [点击查看](https://github.com/faripoorasl/BPB-VPN-Windows) |
+| 184 | 2026-11-29 | Jk-z-Box/warp-chain-linux | 0 | Cloudflare WARP MASQUE Endpoint optimizer + multi-protocol chained proxy & inbound server with Web UI and warpctl CLI | [点击查看](https://github.com/Jk-z-Box/warp-chain-linux) |
+| 185 | 2026-11-29 | AWSL-1145-67/cloudflare-warp-toolkit | 0 | 零账号 Cloudflare WARP 工具包：5 平台 usque 二进制 + 一键脚本，QUIC/HTTP3 免费翻墙；附图形客户端横评、完整排障手册与实测数据。 | [点击查看](https://github.com/AWSL-1145-67/cloudflare-warp-toolkit) |
