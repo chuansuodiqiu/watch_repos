@@ -3,7 +3,7 @@ name: Watch GitHub Repos
 on:
   schedule:
     # 每天 UTC 00:00 运行（北京时间 08:00）
-    - cron: '0 0 * * *'
+    - cron: '0 * * * *'
   workflow_dispatch: {}   # 支持手动触发
 
 permissions:
