@@ -2,8 +2,8 @@
 
 > 关键词: `warp masque` / `zerotrust masque` / `usque` / `aether masque` / `WarpScout`  
 > 排序: 按项目创建时间（从早到晚）  
-> 最后更新: 2026-12-01 02:09:40 UTC  
-> 共 190 个项目
+> 最后更新: 2026-12-01 20:40:33 UTC  
+> 共 191 个项目
 
 | # | 创建时间 | 项目名 | Star | 项目介绍 | 链接 |
 | ---: | --- | --- | ---: | --- | --- |
@@ -197,3 +197,4 @@
 | 188 | 2026-11-29 | AWSL-1145-67/cloudflare-warp-toolkit | 0 | 零账号 Cloudflare WARP 工具包：5 平台 usque 二进制 + 一键脚本，QUIC/HTTP3 免费翻墙；附图形客户端横评、完整排障手册与实测数据。 | [点击查看](https://github.com/AWSL-1145-67/cloudflare-warp-toolkit) |
 | 189 | 2026-11-30 | tanyniu/usque-custom-pro | 0 | (无描述) | [点击查看](https://github.com/tanyniu/usque-custom-pro) |
 | 190 | 2026-11-30 | fdoo24/xui-proxy-stack | 0 | Automated 3X-UI proxy stack installer (ByeDPI, Warpscout, Opera Proxy EU/AM) and self-healing vpn-watchdog | [点击查看](https://github.com/fdoo24/xui-proxy-stack) |
+| 191 | 2026-12-01 | To0fan/usque | 0 | (无描述) | [点击查看](https://github.com/To0fan/usque) |
