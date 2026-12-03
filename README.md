@@ -2,8 +2,8 @@
 
 > 关键词: `warp masque` / `zerotrust masque` / `usque` / `aether masque` / `WarpScout`  
 > 排序: 按项目创建时间（从早到晚）  
-> 最后更新: 2026-12-02 16:38:28 UTC  
-> 共 193 个项目
+> 最后更新: 2026-12-03 18:41:21 UTC  
+> 共 197 个项目
 
 | # | 创建时间 | 项目名 | Star | 项目介绍 | 链接 |
 | ---: | --- | --- | ---: | --- | --- |
@@ -200,3 +200,7 @@
 | 191 | 2026-11-30 | fdoo24/xui-proxy-stack | 0 | Automated 3X-UI proxy stack installer (ByeDPI, Warpscout, Opera Proxy EU/AM) and self-healing vpn-watchdog | [点击查看](https://github.com/fdoo24/xui-proxy-stack) |
 | 192 | 2026-12-01 | To0fan/usque | 0 | (无描述) | [点击查看](https://github.com/To0fan/usque) |
 | 193 | 2026-12-01 | armandho-dev/ocproxyhop | 0 | Fail-closed WARP MASQUE egress proxy for 9Router's OpenCode Free provider. Rotates egress IPs on quota limits; 9Router stays unmodified, no direct fallback. | [点击查看](https://github.com/armandho-dev/ocproxyhop) |
+| 194 | 2026-12-02 | awaragml00029-debug/xpool | 0 | Multi-engine Xray proxy pool gateway (CF WARP MASQUE/WG, Tailscale multi-instance, vproxy CIDR) | [点击查看](https://github.com/awaragml00029-debug/xpool) |
+| 195 | 2026-12-02 | apexstars/usque-app | 0 | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules. | [点击查看](https://github.com/apexstars/usque-app) |
+| 196 | 2026-12-02 | yorkeru/usque-app-ios | 0 | (无描述) | [点击查看](https://github.com/yorkeru/usque-app-ios) |
+| 197 | 2026-12-03 | mahdiabedian/winarp | 0 | Static Xray config generator chaining Cloudflare WARP MASQUE to Windscribe WireGuard | [点击查看](https://github.com/mahdiabedian/winarp) |
