@@ -2,8 +2,8 @@
 
 > 关键词: `warp masque` / `zerotrust masque` / `usque` / `aether masque` / `WarpScout`  
 > 排序: 按项目创建时间（从早到晚）  
-> 最后更新: 2026-12-05 01:38:07 UTC  
-> 共 197 个项目
+> 最后更新: 2026-12-05 10:23:50 UTC  
+> 共 199 个项目
 
 | # | 创建时间 | 项目名 | Star | 项目介绍 | 链接 |
 | ---: | --- | --- | ---: | --- | --- |
@@ -192,15 +192,17 @@
 | 183 | 2026-11-26 | surena-prog/arena-vpn2 | 0 | Open-source Android VPN for censorship resistance — Aether, Shroudly, Geph5 & VLESS. | [点击查看](https://github.com/surena-prog/arena-vpn2) |
 | 184 | 2026-11-27 | h2yq2a2g/v6mux | 0 | Per-account Cloudflare WARP IPv6 MASQUE multiplexer for CLIProxyAPI | [点击查看](https://github.com/h2yq2a2g/v6mux) |
 | 185 | 2026-11-27 | drno88/warpscout-fork-gui | 0 | (无描述) | [点击查看](https://github.com/drno88/warpscout-fork-gui) |
-| 186 | 2026-11-28 | Mehi-s/BPB-VPN | 0 | An open-source VPN client for bypassing censorship, with self-deployed Cloudflare Workers, WARP, MASQUE, Psiphon, Tor, DNS mode and Chain proxies. | [点击查看](https://github.com/Mehi-s/BPB-VPN) |
-| 187 | 2026-11-28 | faripoorasl/BPB-VPN-Windows | 0 | BPB VPN for Windows — the Windows-desktop port of the BPB-VPN Android app. VLESS/WARP/MASQUE over Cloudflare, Psiphon, Tor, SSH — Xray-core + Wintun, Flutter UI. GPL-3.0 | [点击查看](https://github.com/faripoorasl/BPB-VPN-Windows) |
-| 188 | 2026-11-29 | Jk-z-Box/warp-chain-linux | 0 | Cloudflare WARP MASQUE Endpoint optimizer + multi-protocol chained proxy & inbound server with Web UI and warpctl CLI | [点击查看](https://github.com/Jk-z-Box/warp-chain-linux) |
-| 189 | 2026-11-29 | AWSL-1145-67/cloudflare-warp-toolkit | 0 | 零账号 Cloudflare WARP 工具包：5 平台 usque 二进制 + 一键脚本，QUIC/HTTP3 免费翻墙；附图形客户端横评、完整排障手册与实测数据。 | [点击查看](https://github.com/AWSL-1145-67/cloudflare-warp-toolkit) |
-| 190 | 2026-11-30 | tanyniu/usque-custom-pro | 0 | (无描述) | [点击查看](https://github.com/tanyniu/usque-custom-pro) |
-| 191 | 2026-11-30 | fdoo24/xui-proxy-stack | 0 | Automated 3X-UI proxy stack installer (ByeDPI, Warpscout, Opera Proxy EU/AM) and self-healing vpn-watchdog | [点击查看](https://github.com/fdoo24/xui-proxy-stack) |
-| 192 | 2026-12-01 | To0fan/usque | 0 | (无描述) | [点击查看](https://github.com/To0fan/usque) |
-| 193 | 2026-12-01 | armandho-dev/ocproxyhop | 0 | Fail-closed WARP MASQUE egress proxy for 9Router's OpenCode Free provider. Rotates egress IPs on quota limits; 9Router stays unmodified, no direct fallback. | [点击查看](https://github.com/armandho-dev/ocproxyhop) |
-| 194 | 2026-12-02 | awaragml00029-debug/xpool | 0 | Multi-engine Xray proxy pool gateway (CF WARP MASQUE/WG, Tailscale multi-instance, vproxy CIDR) | [点击查看](https://github.com/awaragml00029-debug/xpool) |
-| 195 | 2026-12-02 | apexstars/usque-app | 0 | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules. | [点击查看](https://github.com/apexstars/usque-app) |
-| 196 | 2026-12-02 | yorkeru/usque-app-ios | 0 | (无描述) | [点击查看](https://github.com/yorkeru/usque-app-ios) |
-| 197 | 2026-12-03 | mahdiabedian/winarp | 0 | Static Xray config generator chaining Cloudflare WARP MASQUE to Windscribe WireGuard | [点击查看](https://github.com/mahdiabedian/winarp) |
+| 186 | 2026-11-27 | mahdima7999/mma-releases | 0 | 🛡️ MMA VPN — 66+ Free VPNs, Cloudflare MASQUE/WARP, Xray 26, Psiphon, Tor & Serverless Cloud Panels in One Ad-Free Android App / جعبه ابزار رایگان گذر از فیلترینگ و تحریم | [点击查看](https://github.com/mahdima7999/mma-releases) |
+| 187 | 2026-11-28 | Mehi-s/BPB-VPN | 0 | An open-source VPN client for bypassing censorship, with self-deployed Cloudflare Workers, WARP, MASQUE, Psiphon, Tor, DNS mode and Chain proxies. | [点击查看](https://github.com/Mehi-s/BPB-VPN) |
+| 188 | 2026-11-28 | faripoorasl/BPB-VPN-Windows | 0 | BPB VPN for Windows — the Windows-desktop port of the BPB-VPN Android app. VLESS/WARP/MASQUE over Cloudflare, Psiphon, Tor, SSH — Xray-core + Wintun, Flutter UI. GPL-3.0 | [点击查看](https://github.com/faripoorasl/BPB-VPN-Windows) |
+| 189 | 2026-11-29 | Jk-z-Box/warp-chain-linux | 0 | Cloudflare WARP MASQUE Endpoint optimizer + multi-protocol chained proxy & inbound server with Web UI and warpctl CLI | [点击查看](https://github.com/Jk-z-Box/warp-chain-linux) |
+| 190 | 2026-11-29 | AWSL-1145-67/cloudflare-warp-toolkit | 0 | 零账号 Cloudflare WARP 工具包：5 平台 usque 二进制 + 一键脚本，QUIC/HTTP3 免费翻墙；附图形客户端横评、完整排障手册与实测数据。 | [点击查看](https://github.com/AWSL-1145-67/cloudflare-warp-toolkit) |
+| 191 | 2026-11-30 | tanyniu/usque-custom-pro | 0 | (无描述) | [点击查看](https://github.com/tanyniu/usque-custom-pro) |
+| 192 | 2026-11-30 | fdoo24/xui-proxy-stack | 0 | Automated 3X-UI proxy stack installer (ByeDPI, Warpscout, Opera Proxy EU/AM) and self-healing vpn-watchdog | [点击查看](https://github.com/fdoo24/xui-proxy-stack) |
+| 193 | 2026-12-01 | To0fan/usque | 0 | (无描述) | [点击查看](https://github.com/To0fan/usque) |
+| 194 | 2026-12-01 | armandho-dev/ocproxyhop | 0 | Fail-closed WARP MASQUE egress proxy for 9Router's OpenCode Free provider. Rotates egress IPs on quota limits; 9Router stays unmodified, no direct fallback. | [点击查看](https://github.com/armandho-dev/ocproxyhop) |
+| 195 | 2026-12-01 | NottDevv/NotDev-VPN-Dev | 0 | An open-source VPN client for bypassing censorship, with self-deployed Cloudflare Workers, WARP, MASQUE, Psiphon, Tor, DNS mode and Chain proxies plus Firefox VPN | [点击查看](https://github.com/NottDevv/NotDev-VPN-Dev) |
+| 196 | 2026-12-02 | awaragml00029-debug/xpool | 0 | Multi-engine Xray proxy pool gateway (CF WARP MASQUE/WG, Tailscale multi-instance, vproxy CIDR) | [点击查看](https://github.com/awaragml00029-debug/xpool) |
+| 197 | 2026-12-02 | apexstars/usque-app | 0 | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules. | [点击查看](https://github.com/apexstars/usque-app) |
+| 198 | 2026-12-02 | yorkeru/usque-app-ios | 0 | (无描述) | [点击查看](https://github.com/yorkeru/usque-app-ios) |
+| 199 | 2026-12-03 | mahdiabedian/winarp | 0 | Static Xray config generator chaining Cloudflare WARP MASQUE to Windscribe WireGuard | [点击查看](https://github.com/mahdiabedian/winarp) |
